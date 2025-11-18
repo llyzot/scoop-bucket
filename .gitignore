@@ -1,0 +1,6 @@
+# General artifacts
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
