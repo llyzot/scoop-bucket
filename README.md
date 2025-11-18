@@ -7,7 +7,7 @@ This bucket provides Windows packages for various tools.
 Add the bucket:
 
 ```powershell
-scoop bucket add atm https://github.com/zhaochengcube/scoop-atm
+scoop bucket add atm https://github.com/llyzot/scoop-bucket
 ```
 
 ### ATM (Augment Token Manager)
