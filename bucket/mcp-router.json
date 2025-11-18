@@ -1,0 +1,37 @@
+{
+  "version": "0.6.0",
+  "description": "A Unified MCP Server Management App",
+  "homepage": "https://mcp-router.net",
+  "license": {
+    "identifier": "Proprietary",
+    "url": "https://github.com/mcp-router/mcp-router"
+  },
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/mcp-router/mcp-router/releases/download/v0.6.0/MCP.Router-win32-x64-0.6.0.zip",
+      "hash": "0609f2502deee0d09fd238f5fa521231d524f6953b709d02766ab4b218ce68ac"
+    }
+  },
+  "bin": [
+    [
+      "MCP Router.exe",
+      "mcp-router"
+    ]
+  ],
+  "shortcuts": [
+    [
+      "MCP Router.exe",
+      "MCP Router"
+    ]
+  ],
+  "checkver": {
+    "github": "mcp-router/mcp-router"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/mcp-router/mcp-router/releases/download/v$version/MCP.Router-win32-x64-$version.zip"
+      }
+    }
+  }
+}
